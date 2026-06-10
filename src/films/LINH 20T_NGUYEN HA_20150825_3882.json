@@ -1,0 +1,409 @@
+{
+  "_synthetic": true,
+  "image_id": "LINH 20T_NGUYEN HA_20150825_3882",
+  "native": {
+    "w": 2444,
+    "h": 1292
+  },
+  "image_meta": {
+    "patient_age": 21,
+    "view": "panoramic",
+    "quality_flags": [
+      "adequate"
+    ]
+  },
+  "structures": [
+    {
+      "id": "s1",
+      "label": "maxillary_sinus",
+      "category": "anatomy",
+      "region": "maxilla_left",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.593,
+          0.232,
+          0.155,
+          0.201
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "nasal_cavity"
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "maxillary_sinus",
+      "category": "anatomy",
+      "region": "maxilla_right",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.254,
+          0.232,
+          0.155,
+          0.201
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "nasal_cavity"
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "nasal_cavity",
+      "category": "anatomy",
+      "region": "maxilla_midline",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.442,
+          0.193,
+          0.119,
+          0.178
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "maxillary_sinus"
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "nasal_septum",
+      "category": "anatomy",
+      "region": "maxilla_midline",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.493,
+          0.178,
+          0.016,
+          0.193
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": []
+    },
+    {
+      "id": "s5",
+      "label": "hard_palate",
+      "category": "anatomy",
+      "region": "maxilla_midline",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.335,
+          0.402,
+          0.331,
+          0.031
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": []
+    },
+    {
+      "id": "s6",
+      "label": "ian_canal",
+      "category": "anatomy",
+      "region": "mandible_left",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "polygon",
+        "norm": [
+          [
+            0.614,
+            0.635
+          ],
+          [
+            0.777,
+            0.681
+          ],
+          [
+            0.839,
+            0.774
+          ],
+          [
+            0.818,
+            0.797
+          ],
+          [
+            0.757,
+            0.712
+          ],
+          [
+            0.614,
+            0.666
+          ]
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "submandibular_fossa"
+      ]
+    },
+    {
+      "id": "s7",
+      "label": "ian_canal",
+      "category": "anatomy",
+      "region": "mandible_right",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "polygon",
+        "norm": [
+          [
+            0.389,
+            0.635
+          ],
+          [
+            0.225,
+            0.681
+          ],
+          [
+            0.164,
+            0.774
+          ],
+          [
+            0.184,
+            0.797
+          ],
+          [
+            0.246,
+            0.712
+          ],
+          [
+            0.389,
+            0.666
+          ]
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "submandibular_fossa"
+      ]
+    },
+    {
+      "id": "s8",
+      "label": "mental_foramen",
+      "category": "anatomy",
+      "region": "mandible_left",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.606,
+          0.728,
+          0.029,
+          0.046
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "pulp"
+      ]
+    },
+    {
+      "id": "s9",
+      "label": "mental_foramen",
+      "category": "anatomy",
+      "region": "mandible_right",
+      "radiographic_density": "radiolucent",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.368,
+          0.728,
+          0.029,
+          0.046
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "pulp"
+      ]
+    },
+    {
+      "id": "s10",
+      "label": "condyle",
+      "category": "anatomy",
+      "region": "tmj_left",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.88,
+          0.178,
+          0.061,
+          0.116
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "coronoid_process"
+      ]
+    },
+    {
+      "id": "s11",
+      "label": "condyle",
+      "category": "anatomy",
+      "region": "tmj_right",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.061,
+          0.178,
+          0.061,
+          0.116
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "coronoid_process"
+      ]
+    },
+    {
+      "id": "s12",
+      "label": "coronoid_process",
+      "category": "anatomy",
+      "region": "maxilla_left",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.818,
+          0.279,
+          0.053,
+          0.116
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "condyle"
+      ]
+    },
+    {
+      "id": "s13",
+      "label": "ramus",
+      "category": "anatomy",
+      "region": "mandible_left",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.831,
+          0.31,
+          0.094,
+          0.402
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": []
+    },
+    {
+      "id": "s14",
+      "label": "mandibular_angle",
+      "category": "anatomy",
+      "region": "mandible_left",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.843,
+          0.758,
+          0.074,
+          0.124
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": []
+    },
+    {
+      "id": "s15",
+      "label": "inferior_border",
+      "category": "anatomy",
+      "region": "mandible_midline",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.368,
+          0.913,
+          0.266,
+          0.035
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": []
+    },
+    {
+      "id": "s16",
+      "label": "hyoid",
+      "category": "artifact",
+      "region": "skull_base",
+      "radiographic_density": "radiopaque",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.458,
+          0.89,
+          0.09,
+          0.039
+        ],
+        "roi_placeholder": true
+      },
+      "commonly_confused_with": [
+        "inferior_border"
+      ]
+    }
+  ],
+  "wisdom_teeth": [
+    {
+      "id": "t38",
+      "fdi": "38",
+      "roi": {
+        "type": "bbox",
+        "norm": [
+          0.769,
+          0.557,
+          0.07,
+          0.178
+        ],
+        "roi_placeholder": true
+      },
+      "eruption_status": "partial_bony_impaction",
+      "winter_angulation": "mesioangular",
+      "pell_gregory_ramus": "II",
+      "pell_gregory_depth": "C",
+      "parant_class": "III",
+      "pederson_score": 6,
+      "pederson_band": "moderate",
+      "ian_signs": [
+        "none"
+      ],
+      "ian_proximity": "not_close",
+      "associated_pathology": [
+        "pericoronal_radiolucency",
+        "caries_8"
+      ],
+      "malignancy_suspicion": "none",
+      "malignancy_features": [
+        "well_defined_corticated",
+        "displaces_teeth"
+      ],
+      "removal_indication": [
+        "pathology",
+        "untreatable_caries"
+      ],
+      "removal_recommended": true,
+      "removal_rationale": "Removal indicated: pathology, untreatable_caries."
+    }
+  ]
+}
